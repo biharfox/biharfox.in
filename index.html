@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiharFox | Premium Makhana from the Heart of Bihar</title>
+    <meta name="description"
+        content="BiharFox offers 100% natural, premium, and healthy makhana (fox nuts) sourced directly from the farmers of Bihar.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animate On Scroll -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Background glowing orbs for Glassmorphism -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand-logo">Bihar<span>Fox</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#buy">Buy Now</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-btn" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <span class="badge" data-aos="fade-up" data-aos-delay="200">Premium Quality</span>
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="300">From the Heart of Bihar<br>to Your Snack Bowl
+            </h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="400">Experience the purity, health, and
+                tradition of our premium roasted makhana.</p>
+            <div class="hero-ctas" data-aos="fade-up" data-aos-delay="500">
+                <a href="#buy" class="btn btn-primary magnetic-btn">Shop Now</a>
+                <a href="#story" class="btn btn-secondary magnetic-btn">Explore Our Story</a>
+            </div>
+        </div>
+        <div class="hero-visual" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="300">
+            <!-- Floating element representing the product -->
+            <div class="floating-element">
+                <img src="Rare edible seeds that grow underwater.jpg" alt="Premium Makhana" class="hero-img">
+                <div class="glass-card absolute-stat">
+                    <i class="fas fa-star" style="color: var(--gold-light);"></i>
+                    <div>
+                        <strong>4.9/5</strong>
+                        <span>Customer Rating</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Our Story Section -->
+    <section class="section story-section" id="story">
+        <div class="container container-split align-center">
+            <div class="story-image-wrapper" data-aos="fade-right">
+                <div class="story-image">
+                    <img src="Rare edible seeds that grow underwater.jpg"
+                        alt="Rare edible seeds that grow underwater (Makhana)" class="story-img parallax-img">
+                </div>
+                <!-- Premium badges floating over image -->
+                <div class="story-badge bounce-anim">
+                    <i class="fas fa-leaf"></i>
+                    <div>
+                        <strong>100%</strong>
+                        <span>Natural</span>
+                    </div>
+                </div>
+                <!-- Decorative background elements -->
+                <div class="story-outline"></div>
+            </div>
+
+            <div class="story-content" data-aos="fade-left">
+                <h2 class="section-title">Our <span class="gold-text">Story</span></h2>
+                <div class="story-subtitle-wrapper">
+                    <h3 class="story-subtitle">Rooted in Mithila, Grown for the World</h3>
+                </div>
+                <p>BiharFox was born from a simple vision: to take the pure, healthy, and traditional makhana of Bihar
+                    to snack bowls across the globe. We partner directly with the skilled farmers of Mithila, ensuring
+                    they get fair value while you get the finest quality.</p>
+                <p>Every crunch of BiharFox makhana carries the legacy of generations, the hard work of local farmers,
+                    and our promise of unadulterated passion for healthy snacking.</p>
+                <a href="#buy" class="btn btn-primary mt-4 magnetic-btn">Taste the Tradition <i
+                        class="fas fa-arrow-right" style="margin-left: 8px;"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buy Now Section -->
+    <section class="section buy-section glass-section" id="buy">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h2 class="section-title">Get Your <span class="gold-text">Fix</span></h2>
+                <p class="section-subtitle">Available on your favorite delivery platforms</p>
+            </div>
+            <div class="platforms-grid">
+                <!-- Amazon -->
+                <div class="platform-card glassmorphism-card hover-glow" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fab fa-amazon platform-icon"></i>
+                    <h3>Amazon</h3>
+                    <p>Prime Delivery Available</p>
+                    <a href="#" class="btn btn-outline magnetic-btn" target="_blank">Buy Now</a>
+                </div>
+                <!-- Flipkart -->
+                <div class="platform-card glassmorphism-card hover-glow" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fas fa-shopping-bag platform-icon" style="color: #2874f0;"></i>
+                    <h3>Flipkart</h3>
+                    <p>Special Offers Inside</p>
+                    <a href="#" class="btn btn-outline magnetic-btn" target="_blank">Buy Now</a>
+                </div>
+                <!-- Blinkit -->
+                <div class="platform-card glassmorphism-card hover-glow" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fas fa-bolt platform-icon" style="color: #fccc04;"></i>
+                    <h3>Blinkit</h3>
+                    <p>Delivery in 10 Minutes</p>
+                    <a href="#" class="btn btn-outline magnetic-btn" target="_blank">Buy Now</a>
+                </div>
+                <!-- WhatsApp -->
+                <div class="platform-card glassmorphism-card hover-glow" data-aos="zoom-in" data-aos-delay="400">
+                    <i class="fab fa-whatsapp platform-icon" style="color: #25D366;"></i>
+                    <h3>WhatsApp</h3>
+                    <p>Order Directly</p>
+                    <a href="#" class="btn btn-outline magnetic-btn" target="_blank">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why BiharFox (USP) -->
+    <section class="section usp-section" id="benefits">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h2 class="section-title">Why <span class="gold-text">BiharFox?</span></h2>
+                <p class="section-subtitle">The perfect blend of taste and health</p>
+            </div>
+            <div class="usp-grid">
+                <div class="usp-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-leaf usp-icon"></i>
+                    <h3>100% Natural & Organic</h3>
+                    <p>No artificial flavors or colors. Just pure, wholesome goodness from nature.</p>
+                </div>
+                <div class="usp-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-hand-holding-heart usp-icon"></i>
+                    <h3>Sourced Directly</h3>
+                    <p>Ethically sourced straight from the traditional makhana farmers of Bihar.</p>
+                </div>
+                <div class="usp-card" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-dumbbell usp-icon"></i>
+                    <h3>High Protein</h3>
+                    <p>The ultimate guilt-free snack packed with protein and essential nutrients.</p>
+                </div>
+                <div class="usp-card" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fas fa-ban usp-icon"></i>
+                    <h3>Zero Preservatives</h3>
+                    <p>Our premium packaging ensures freshness without any harmful chemicals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section bg-light" id="faq">
+        <div class="container faq-container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Got <span class="gold-text">Questions?</span></h2>
+            </div>
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">What is makhana? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Makhana, also known as fox nuts or lotus seeds, is an ancient superfood harvested from the
+                            Euryale ferox plant. It is widely cultivated in the wetlands of Bihar, India.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What are the benefits of eating makhana? <i
+                            class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Makhana is low in calories, high in protein, and rich in antioxidants. It helps in weight
+                            management, maintains blood pressure, and is an excellent anti-aging snack.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Why is Bihar makhana so special? <i
+                            class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Bihar accounts for over 85% of the world's makhana production. The unique climate and
+                            wetlands of regions like Mithila provide the absolute perfect conditions for growing the
+                            highest quality, fluffiest fox nuts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback / Contact Section -->
+    <section class="section contact-section position-relative" id="contact"
+        style="position: relative; overflow: hidden; z-index: 1;">
+        <!-- Background Orbs specific to contact -->
+        <div class="contact-orb orb-left"></div>
+        <div class="contact-orb orb-right"></div>
+
+        <div class="container container-split align-center" style="position: relative; z-index: 2;">
+            <div class="contact-info" data-aos="fade-right">
+                <h2 class="section-title">Get in <span class="gold-text">Touch</span></h2>
+                <div class="story-subtitle-wrapper">
+                    <h3 class="story-subtitle">We would love to hear from you</h3>
+                </div>
+                <p style="margin-bottom: 2rem;">Whether you have a question about our premium makhana, want to share
+                    some
+                    feedback, or just want to explore partnership opportunities, we're here.</p>
+                <div class="contact-methods">
+                    <a href="mailto:biharfox@gmail.com" class="contact-card">
+                        <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                        <div class="card-text">
+                            <small>Email Us</small>
+                            <strong>biharfox@gmail.com</strong>
+                        </div>
+                    </a>
+                    <a href="#" class="contact-card">
+                        <div class="icon-box instagram"><i class="fab fa-instagram"></i></div>
+                        <div class="card-text">
+                            <small>Follow Us</small>
+                            <strong>@biharfox</strong>
+                        </div>
+                    </a>
+                    <a href="#" class="contact-card">
+                        <div class="icon-box whatsapp"><i class="fab fa-whatsapp"></i></div>
+                        <div class="card-text">
+                            <small>Direct Message</small>
+                            <strong>Chat on WhatsApp</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-form-container premium-glass-form" data-aos="fade-left">
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for your feedback ❤️');">
+                    <div class="form-header">
+                        <h3>Send us a Message</h3>
+                        <p>Fill out the form below and we'll get back to you shortly.</p>
+                    </div>
+
+                    <div class="form-group input-anim">
+                        <input type="text" id="name" required class="form-control" placeholder=" ">
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group input-anim">
+                        <input type="email" id="email" required class="form-control" placeholder=" ">
+                        <label for="email">Your Email Address</label>
+                    </div>
+                    <div class="form-group input-anim">
+                        <textarea id="message" rows="4" required class="form-control" placeholder=" "></textarea>
+                        <label for="message">How can we help you?</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-submit magnetic-btn"
+                        style="display: flex; justify-content: center; align-items: center; gap: 10px;">
+                        <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer position-relative" style="overflow: hidden;">
+        <!-- Decorative Orbs -->
+        <div class="footer-orb orb-1"></div>
+        <div class="footer-orb orb-2"></div>
+
+        <div class="container footer-content premium-footer-wrap">
+            <div class="footer-brand" data-aos="fade-up">
+                <a href="#" class="brand-logo">Bihar<span>Fox</span></a>
+                <p class="tagline">"Proudly From Bihar"</p>
+
+                <div class="founder-badge">
+                    <div class="founder-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="founder-info">
+                        <span class="founder-label">Founded by</span>
+                        <span class="founder-name">Md Masoom Raza</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-newsletter" data-aos="fade-up" data-aos-delay="100">
+                <h4>Join the Fox Club</h4>
+                <p class="newsletter-text">Subscribe for crisp updates and get 10% off your first order!</p>
+                <form class="newsletter-form premium-input-group"
+                    onsubmit="event.preventDefault(); alert('Welcome to the club!');">
+                    <input type="email" placeholder="Your email address" required class="premium-input">
+                    <button type="submit" class="btn btn-primary premium-submit magnetic-btn"><i
+                            class="fas fa-arrow-right"></i></button>
+                </form>
+            </div>
+
+            <div class="footer-links" data-aos="fade-up" data-aos-delay="200">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#story">Our Story</a></li>
+                    <li><a href="#buy">Buy Now</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social" data-aos="fade-up" data-aos-delay="300">
+                <h4>Follow Us</h4>
+                <div class="social-icons premium-socials">
+                    <a href="#" class="magnetic-btn"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="magnetic-btn"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="magnetic-btn"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom glass-bottom">
+            <div class="container bottom-flex">
+                <p>&copy; 2026 BiharFox. All rights reserved.</p>
+                <p class="made-with-love">Made with <i class="fas fa-heart text-danger"></i> in India By Masoom Raza</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body></html>
